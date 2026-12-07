@@ -1,0 +1,13 @@
+{
+  "appId": "com.suparsh.chirag.hebittracker",
+  "appName": "Chirag Hebit Tracker",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "iconColor": "#FF7A1A"
+    }
+  }
+}

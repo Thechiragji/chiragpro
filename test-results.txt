@@ -1,0 +1,13 @@
+
+> chirag-hebit-tracker@3.0.0 test
+> node scripts/check.cjs
+
+PASS fresh state
+PASS count tracking and persistence
+PASS partial day counts in rate
+PASS backup wrapper + legacy
+PASS reject malformed log and habit
+PASS sanitize imported styling
+PASS timer timestamp
+PASS demo generation and real snapshot
+JavaScript syntax, webDir and isolated logic checks passed. Native and browser UI tests are not covered.

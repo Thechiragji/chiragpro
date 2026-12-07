@@ -1,0 +1,25 @@
+{
+  "name": "chirag-hebit-tracker",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Chirag Hebit Tracker - habit tracking Android app",
+  "scripts": {
+    "android:add": "npx cap add android",
+    "sync": "npx cap sync android",
+    "open": "npx cap open android",
+    "test": "node scripts/check.cjs",
+    "preview": "npx --yes http-server www -p 8080"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/cli": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/local-notifications": "^8.0.0",
+    "@capacitor/app": "^8.0.0",
+    "@capacitor/filesystem": "^8.0.0",
+    "@capacitor/share": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
