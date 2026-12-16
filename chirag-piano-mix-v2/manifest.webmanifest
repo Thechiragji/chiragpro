@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Chirag Piano Mix V2 Preview",
+  "short_name": "Piano V2 Demo",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090B14",
+  "theme_color": "#090B14",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
